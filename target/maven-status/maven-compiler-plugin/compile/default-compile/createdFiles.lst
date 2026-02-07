@@ -1,0 +1,7 @@
+com\order\service\dto\OrderRequest.class
+com\order\service\dto\OrderResponse.class
+com\order\service\OrderServiceApplication.class
+com\order\service\domain\Order.class
+com\order\service\controller\OrderController.class
+com\order\service\service\OrderService.class
+com\order\service\repository\OrderRepository.class
